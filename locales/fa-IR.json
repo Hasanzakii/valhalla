@@ -1,0 +1,2363 @@
+{
+  "posix_locale": "fa_IR.UTF-8",
+  "aliases": [
+    "fa"
+  ],
+  "instructions": {
+    "arrive": {
+      "phrases": {
+        "0": "رسیدن: <TIME>.",
+        "1": "رسیدن: <TIME> در <TRANSIT_STOP>."
+      },
+      "example_phrases": {
+        "0": [
+          "Arrive: 8:02 AM."
+        ],
+        "1": [
+          "Arrive: 8:02 AM at 8 St - NYU."
+        ]
+      }
+    },
+    "arrive_verbal": {
+      "phrases": {
+        "0": "Arrive at <TIME>.",
+        "1": "Arrive at <TIME> at <TRANSIT_STOP>."
+      },
+      "example_phrases": {
+        "0": [
+          "Arrive at 8:02 AM."
+        ],
+        "1": [
+          "Arrive at 8:02 AM at 8 St - NYU."
+        ]
+      }
+    },
+    "bear": {
+      "phrases": {
+        "0": "به سمت <RELATIVE_DIRECTION> متمایل شوید.",
+        "1": "به سمت <RELATIVE_DIRECTION> متمایل شوید و وارد <STREET_NAMES> شوید.",
+        "2": "به سمت <RELATIVE_DIRECTION> متمایل شوید و وارد <BEGIN_STREET_NAMES> شوید. سپس در <STREET_NAMES> ادامه دهید.",
+        "3": "به سمت <RELATIVE_DIRECTION> متمایل شوید تا در <STREET_NAMES> بمانید.",
+        "4": "در <JUNCTION_NAME> به سمت <RELATIVE_DIRECTION> متمایل شوید.",
+        "5": "به سمت <RELATIVE_DIRECTION> متمایل شوید و به‌سمت <TOWARD_SIGN> بروید."
+      },
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk",
+        "the stairs",
+        "the bridge",
+        "the tunnel"
+      ],
+      "relative_directions": [
+        "چپ",
+        "راست"
+      ],
+      "example_phrases": {
+        "0": [
+          "Bear right."
+        ],
+        "1": [
+          "Bear left onto Arlen Road."
+        ],
+        "2": [
+          "Bear right onto Belair Road/US 1 Business. Continue on US 1 Business."
+        ],
+        "3": [
+          "Bear left to stay on US 15 South."
+        ],
+        "4": [
+          "Bear right at Mannenbashi East."
+        ],
+        "5": [
+          "Bear left toward Baltimore."
+        ]
+      }
+    },
+    "bear_verbal": {
+      "phrases": {
+        "0": "به سمت <RELATIVE_DIRECTION> متمایل شوید.",
+        "1": "به سمت <RELATIVE_DIRECTION> متمایل شوید و وارد <STREET_NAMES> شوید.",
+        "2": "به سمت <RELATIVE_DIRECTION> متمایل شوید و وارد <BEGIN_STREET_NAMES> شوید.",
+        "3": "به سمت <RELATIVE_DIRECTION> متمایل شوید تا در <STREET_NAMES> بمانید.",
+        "4": "در <JUNCTION_NAME> به سمت <RELATIVE_DIRECTION> متمایل شوید.",
+        "5": "به سمت <RELATIVE_DIRECTION> متمایل شوید و به‌سمت <TOWARD_SIGN> بروید."
+      },
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk",
+        "the stairs",
+        "the bridge",
+        "the tunnel"
+      ],
+      "relative_directions": [
+        "چپ",
+        "راست"
+      ],
+      "example_phrases": {
+        "0": [
+          "Bear right."
+        ],
+        "1": [
+          "Bear left onto Arlen Road."
+        ],
+        "2": [
+          "Bear right onto Belair Road, U.S. 1 Business."
+        ],
+        "3": [
+          "Bear left to stay on U.S. 15 South."
+        ],
+        "4": [
+          "Bear right at Mannenbashi East."
+        ],
+        "5": [
+          "Bear left toward Baltimore."
+        ]
+      }
+    },
+    "becomes": {
+      "phrases": {
+        "0": "<PREVIOUS_STREET_NAMES> becomes <STREET_NAMES>."
+      },
+      "example_phrases": {
+        "0": [
+          "Vine Street becomes Middletown Road."
+        ]
+      }
+    },
+    "becomes_verbal": {
+      "phrases": {
+        "0": "<PREVIOUS_STREET_NAMES> becomes <STREET_NAMES>."
+      },
+      "example_phrases": {
+        "0": [
+          "Vine Street becomes Middletown Road."
+        ]
+      }
+    },
+    "continue": {
+      "phrases": {
+        "0": "ادامه دهید.",
+        "1": "در مسیر <STREET_NAMES> ادامه دهید.",
+        "2": "در <JUNCTION_NAME> ادامه دهید.",
+        "3": "به‌سمت <TOWARD_SIGN> ادامه دهید."
+      },
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk",
+        "the stairs",
+        "the bridge",
+        "the tunnel"
+      ],
+      "example_phrases": {
+        "0": [
+          "Continue."
+        ],
+        "1": [
+          "Continue on 10th Avenue."
+        ],
+        "2": [
+          "Continue at Mannenbashi East."
+        ],
+        "3": [
+          "Continue toward Baltimore."
+        ]
+      }
+    },
+    "continue_verbal": {
+      "phrases": {
+        "0": "ادامه دهید.",
+        "1": "برای <LENGTH> ادامه دهید.",
+        "2": "در مسیر <STREET_NAMES> ادامه دهید.",
+        "3": "در مسیر <STREET_NAMES> برای <LENGTH> ادامه دهید.",
+        "4": "در <JUNCTION_NAME> ادامه دهید.",
+        "5": "در <JUNCTION_NAME> برای <LENGTH> ادامه دهید.",
+        "6": "به‌سمت <TOWARD_SIGN> ادامه دهید.",
+        "7": "به‌سمت <TOWARD_SIGN> برای <LENGTH> ادامه دهید."
+      },
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk",
+        "the stairs",
+        "the bridge",
+        "the tunnel"
+      ],
+      "metric_lengths": [
+        "<KILOMETERS> کیلومتر",
+        "۱ کیلومتر",
+        "<METERS> متر",
+        "کمتر از ۱۰ متر"
+      ],
+      "us_customary_lengths": [
+        "<MILES> miles",
+        "1 mile",
+        "a half mile",
+        "a quarter mile",
+        "<FEET> feet",
+        "less than 10 feet"
+      ],
+      "example_phrases": {
+        "0": [
+          "Continue."
+        ],
+        "1": [
+          "Continue for 300 feet."
+        ],
+        "2": [
+          "Continue on 10th Avenue."
+        ],
+        "3": [
+          "Continue on 10th Avenue for 3 miles."
+        ],
+        "4": [
+          "Continue at Mannenbashi East."
+        ],
+        "5": [
+          "Continue at Mannenbashi East for 2 miles."
+        ],
+        "6": [
+          "Continue toward Baltimore."
+        ],
+        "7": [
+          "Continue toward Baltimore for 5 miles."
+        ]
+      }
+    },
+    "continue_verbal_alert": {
+      "phrases": {
+        "0": "ادامه دهید.",
+        "1": "در مسیر <STREET_NAMES> ادامه دهید.",
+        "2": "در <JUNCTION_NAME> ادامه دهید.",
+        "3": "به‌سمت <TOWARD_SIGN> ادامه دهید."
+      },
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk",
+        "the stairs",
+        "the bridge",
+        "the tunnel"
+      ],
+      "example_phrases": {
+        "0": [
+          "Continue."
+        ],
+        "1": [
+          "Continue on 10th Avenue."
+        ],
+        "2": [
+          "Continue at Mannenbashi East."
+        ],
+        "3": [
+          "Continue toward Baltimore."
+        ]
+      }
+    },
+    "depart": {
+      "phrases": {
+        "0": "Depart: <TIME>.",
+        "1": "Depart: <TIME> from <TRANSIT_STOP>."
+      },
+      "example_phrases": {
+        "0": [
+          "Depart: 8:02 AM."
+        ],
+        "1": [
+          "Depart: 8:02 AM from 8 St - NYU."
+        ]
+      }
+    },
+    "depart_verbal": {
+      "phrases": {
+        "0": "Depart at <TIME>.",
+        "1": "Depart at <TIME> from <TRANSIT_STOP>."
+      },
+      "example_phrases": {
+        "0": [
+          "Depart at 8:02 AM."
+        ],
+        "1": [
+          "Depart at 8:02 AM from 8 St - NYU."
+        ]
+      }
+    },
+    "destination": {
+      "phrases": {
+        "0": "به مقصد رسیدید.",
+        "1": "به <DESTINATION> رسیدید.",
+        "2": "مقصد شما در سمت <RELATIVE_DIRECTION> قرار دارد.",
+        "3": "<DESTINATION> در سمت <RELATIVE_DIRECTION> قرار دارد."
+      },
+      "relative_directions": [
+        "چپ",
+        "راست"
+      ],
+      "example_phrases": {
+        "0": [
+          "You have arrived at your destination."
+        ],
+        "1": [
+          "You have arrived at 3206 Powelton Avenue."
+        ],
+        "2": [
+          "Your destination is on the left.",
+          "Your destination is on the right."
+        ],
+        "3": [
+          "Lancaster Brewing Company is on the left."
+        ]
+      }
+    },
+    "destination_verbal": {
+      "phrases": {
+        "0": "شما به مقصد رسیده‌اید.",
+        "1": "شما به <DESTINATION> رسیده‌اید.",
+        "2": "مقصد شما در سمت <RELATIVE_DIRECTION> قرار دارد.",
+        "3": "<DESTINATION> در سمت <RELATIVE_DIRECTION> قرار دارد."
+      },
+      "relative_directions": [
+        "چپ",
+        "راست"
+      ],
+      "example_phrases": {
+        "0": [
+          "You have arrived at your destination."
+        ],
+        "1": [
+          "You have arrived at 32 o6 Powelton Avenue."
+        ],
+        "2": [
+          "Your destination is on the left.",
+          "Your destination is on the right."
+        ],
+        "3": [
+          "Lancaster Brewing Company is on the left."
+        ]
+      }
+    },
+    "destination_verbal_alert": {
+      "phrases": {
+        "0": "به مقصد خواهید رسید.",
+        "1": "به <DESTINATION> خواهید رسید.",
+        "2": "مقصد شما در سمت <RELATIVE_DIRECTION> خواهد بود.",
+        "3": "<DESTINATION> در سمت <RELATIVE_DIRECTION> خواهد بود."
+      },
+      "relative_directions": [
+        "چپ",
+        "راست"
+      ],
+      "example_phrases": {
+        "0": [
+          "You will arrive at your destination."
+        ],
+        "1": [
+          "You will arrive at 32 o6 Powelton Avenue."
+        ],
+        "2": [
+          "Your destination will be on the left.",
+          "Your destination will be on the right."
+        ],
+        "3": [
+          "Lancaster Brewing Company will be on the left."
+        ]
+      }
+    },
+    "enter_ferry": {
+      "phrases": {
+        "0": "از کشتی استفاده کنید.",
+        "1": "از <STREET_NAMES> استفاده کنید.",
+        "2": "از <STREET_NAMES> <FERRY_LABEL> استفاده کنید.",
+        "3": "به‌سمت <TOWARD_SIGN> با کشتی بروید."
+      },
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk",
+        "the stairs",
+        "the bridge",
+        "the tunnel"
+      ],
+      "ferry_label": "Ferry",
+      "example_phrases": {
+        "0": [
+          "Take the Ferry."
+        ],
+        "1": [
+          "Take the Millersburg Ferry."
+        ],
+        "2": [
+          "Take the Bridgeport - Port Jefferson Ferry."
+        ],
+        "3": [
+          "Take the ferry toward Cape May."
+        ]
+      }
+    },
+    "enter_ferry_verbal": {
+      "phrases": {
+        "0": "Take the Ferry.",
+        "1": "Take the <STREET_NAMES>.",
+        "2": "Take the <STREET_NAMES> <FERRY_LABEL>.",
+        "3": "Take the ferry toward <TOWARD_SIGN>."
+      },
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk",
+        "the stairs",
+        "the bridge",
+        "the tunnel"
+      ],
+      "ferry_label": "Ferry",
+      "example_phrases": {
+        "0": [
+          "Take the Ferry."
+        ],
+        "1": [
+          "Take the Millersburg Ferry."
+        ],
+        "2": [
+          "Take the Bridgeport - Port Jefferson Ferry."
+        ],
+        "3": [
+          "Take the ferry toward Cape May."
+        ]
+      }
+    },
+    "enter_roundabout": {
+      "phrases": {
+        "0": "وارد میدان شوید.",
+        "1": "وارد میدان شوید و از خروجی <ORDINAL_VALUE> خارج شوید.",
+        "2": "وارد میدان شوید و از خروجی <ORDINAL_VALUE> به <ROUNDABOUT_EXIT_STREET_NAMES> بروید.",
+        "3": "وارد میدان شوید و از خروجی <ORDINAL_VALUE> به <ROUNDABOUT_EXIT_BEGIN_STREET_NAMES> بروید. سپس در <ROUNDABOUT_EXIT_STREET_NAMES> ادامه دهید.",
+        "4": "وارد میدان شوید و از خروجی <ORDINAL_VALUE> به‌سمت <TOWARD_SIGN> بروید.",
+        "5": "وارد میدان شوید و از خروجی به <ROUNDABOUT_EXIT_STREET_NAMES> بروید.",
+        "6": "وارد میدان شوید و از خروجی به <ROUNDABOUT_EXIT_BEGIN_STREET_NAMES> بروید. سپس در <ROUNDABOUT_EXIT_STREET_NAMES> ادامه دهید.",
+        "7": "وارد میدان شوید و از خروجی به‌سمت <TOWARD_SIGN> بروید.",
+        "8": "وارد <STREET_NAMES> شوید.",
+        "9": "وارد <STREET_NAMES> شوید و از خروجی <ORDINAL_VALUE> خارج شوید.",
+        "10": "وارد <STREET_NAMES> شوید و از خروجی <ORDINAL_VALUE> به <ROUNDABOUT_EXIT_STREET_NAMES> بروید.",
+        "11": "وارد <STREET_NAMES> شوید و از خروجی <ORDINAL_VALUE> به <ROUNDABOUT_EXIT_BEGIN_STREET_NAMES> بروید. سپس در <ROUNDABOUT_EXIT_STREET_NAMES> ادامه دهید.",
+        "12": "وارد <STREET_NAMES> شوید و از خروجی <ORDINAL_VALUE> به‌سمت <TOWARD_SIGN> بروید.",
+        "13": "وارد <STREET_NAMES> شوید و از خروجی به <ROUNDABOUT_EXIT_STREET_NAMES> بروید.",
+        "14": "وارد <STREET_NAMES> شوید و از خروجی به <ROUNDABOUT_EXIT_BEGIN_STREET_NAMES> بروید. سپس در <ROUNDABOUT_EXIT_STREET_NAMES> ادامه دهید.",
+        "15": "وارد <STREET_NAMES> شوید و از خروجی به‌سمت <TOWARD_SIGN> بروید."
+      },
+      "ordinal_values": [
+        "اول",
+        "دوم",
+        "سوم",
+        "چهارم",
+        "پنجم",
+        "ششم",
+        "هفتم",
+        "هشتم",
+        "نهم",
+        "دهم"
+      ],
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk",
+        "the stairs",
+        "the bridge",
+        "the tunnel"
+      ],
+      "example_phrases": {
+        "0": [
+          "Enter the roundabout."
+        ],
+        "1": [
+          "Enter the roundabout and take the 1st exit.",
+          "Enter the roundabout and take the 2nd exit.",
+          "Enter the roundabout and take the 3rd exit.",
+          "Enter the roundabout and take the 4th exit.",
+          "Enter the roundabout and take the 5th exit.",
+          "Enter the roundabout and take the 6th exit.",
+          "Enter the roundabout and take the 7th exit.",
+          "Enter the roundabout and take the 8th exit.",
+          "Enter the roundabout and take the 9th exit.",
+          "Enter the roundabout and take the 10th exit."
+        ],
+        "2": [
+          "Enter the roundabout and take the 3rd exit onto Main Street."
+        ],
+        "3": [
+          "Enter the roundabout and take the 3rd exit onto US 322/Main Street. Continue on US 322."
+        ],
+        "4": [
+          "Enter the roundabout and take the 3rd exit toward Baltimore."
+        ],
+        "5": [
+          "Enter the roundabout and take the exit onto Main Street."
+        ],
+        "6": [
+          "Enter the roundabout and take the exit onto US 322/Main Street. Continue on US 322."
+        ],
+        "7": [
+          "Enter the roundabout and take the exit toward Baltimore."
+        ],
+        "8": [
+          "Enter Dupont Circle."
+        ],
+        "9": [
+          "Enter Dupont Circle and take the 1st exit."
+        ],
+        "10": [
+          "Enter Dupont Circle and take the 3rd exit onto Main Street."
+        ],
+        "11": [
+          "Enter Dupont Circle and take the 3rd exit onto US 322/Main Street. Continue on US 322."
+        ],
+        "12": [
+          "Enter Dupont Circle and take the 3rd exit toward Baltimore."
+        ],
+        "13": [
+          "Enter Dupont Circle and take the exit onto Main Street."
+        ],
+        "14": [
+          "Enter Dupont Circle and take the exit onto US 322/Main Street. Continue on US 322."
+        ],
+        "15": [
+          "Enter Dupont Circle and take the exit toward Baltimore."
+        ]
+      }
+    },
+    "enter_roundabout_verbal": {
+      "phrases": {
+        "0": "وارد میدان شوید.",
+        "1": "وارد میدان شوید و از خروجی <ORDINAL_VALUE> خارج شوید.",
+        "2": "وارد میدان شوید و از خروجی <ORDINAL_VALUE> به <ROUNDABOUT_EXIT_STREET_NAMES> بروید.",
+        "3": "وارد میدان شوید و از خروجی <ORDINAL_VALUE> به <ROUNDABOUT_EXIT_BEGIN_STREET_NAMES> بروید.",
+        "4": "وارد میدان شوید و از خروجی <ORDINAL_VALUE> به‌سمت <TOWARD_SIGN> بروید.",
+        "5": "وارد میدان شوید و از خروجی به <ROUNDABOUT_EXIT_STREET_NAMES> بروید.",
+        "6": "وارد میدان شوید و از خروجی به <ROUNDABOUT_EXIT_BEGIN_STREET_NAMES> بروید.",
+        "7": "وارد میدان شوید و از خروجی به‌سمت <TOWARD_SIGN> بروید.",
+        "8": "وارد <STREET_NAMES> شوید.",
+        "9": "وارد <STREET_NAMES> شوید و از خروجی <ORDINAL_VALUE> خارج شوید.",
+        "10": "وارد <STREET_NAMES> شوید و از خروجی <ORDINAL_VALUE> به <ROUNDABOUT_EXIT_STREET_NAMES> بروید.",
+        "11": "وارد <STREET_NAMES> شوید و از خروجی <ORDINAL_VALUE> به <ROUNDABOUT_EXIT_BEGIN_STREET_NAMES> بروید.",
+        "12": "وارد <STREET_NAMES> شوید و از خروجی <ORDINAL_VALUE> به‌سمت <TOWARD_SIGN> بروید.",
+        "13": "وارد <STREET_NAMES> شوید و از خروجی به <ROUNDABOUT_EXIT_STREET_NAMES> بروید.",
+        "14": "وارد <STREET_NAMES> شوید و از خروجی به <ROUNDABOUT_EXIT_BEGIN_STREET_NAMES> بروید.",
+        "15": "وارد <STREET_NAMES> شوید و از خروجی به‌سمت <TOWARD_SIGN> بروید."
+      },
+      "ordinal_values": [
+        "اول",
+        "دوم",
+        "سوم",
+        "چهارم",
+        "پنجم",
+        "ششم",
+        "هفتم",
+        "هشتم",
+        "نهم",
+        "دهم"
+      ],
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk",
+        "the stairs",
+        "the bridge",
+        "the tunnel"
+      ],
+      "example_phrases": {
+        "0": [
+          "Enter the roundabout."
+        ],
+        "1": [
+          "Enter the roundabout and take the 1st exit.",
+          "Enter the roundabout and take the 2nd exit.",
+          "Enter the roundabout and take the 3rd exit.",
+          "Enter the roundabout and take the 4th exit.",
+          "Enter the roundabout and take the 5th exit.",
+          "Enter the roundabout and take the 6th exit.",
+          "Enter the roundabout and take the 7th exit.",
+          "Enter the roundabout and take the 8th exit.",
+          "Enter the roundabout and take the 9th exit.",
+          "Enter the roundabout and take the 10th exit."
+        ],
+        "2": [
+          "Enter the roundabout and take the 3rd exit onto Main Street."
+        ],
+        "3": [
+          "Enter the roundabout and take the 3rd exit onto U.S. 3 22/Main Street."
+        ],
+        "4": [
+          "Enter the roundabout and take the 3rd exit toward Baltimore."
+        ],
+        "5": [
+          "Enter the roundabout and take the exit onto Main Street."
+        ],
+        "6": [
+          "Enter the roundabout and take the exit onto U.S. 3 22/Main Street."
+        ],
+        "7": [
+          "Enter the roundabout and take the exit toward Baltimore."
+        ],
+        "8": [
+          "Enter Dupont Circle."
+        ],
+        "9": [
+          "Enter Dupont Circle and take the 1st exit."
+        ],
+        "10": [
+          "Enter Dupont Circle and take the 3rd exit onto Main Street."
+        ],
+        "11": [
+          "Enter Dupont Circle and take the 3rd exit onto U.S. 3 22/Main Street."
+        ],
+        "12": [
+          "Enter Dupont Circle and take the 3rd exit toward Baltimore."
+        ],
+        "13": [
+          "Enter Dupont Circle and take the exit onto Main Street."
+        ],
+        "14": [
+          "Enter Dupont Circle and take the exit onto U.S. 3 22/Main Street."
+        ],
+        "15": [
+          "Enter Dupont Circle and take the exit toward Baltimore."
+        ]
+      }
+    },
+    "exit": {
+      "phrases": {
+        "0": "از خروجی سمت <RELATIVE_DIRECTION> بروید.",
+        "1": "از خروجی <NUMBER_SIGN> در سمت <RELATIVE_DIRECTION> بروید.",
+        "2": "از خروجی <BRANCH_SIGN> در سمت <RELATIVE_DIRECTION> بروید.",
+        "3": "از خروجی <NUMBER_SIGN> در سمت <RELATIVE_DIRECTION> به <BRANCH_SIGN> بروید.",
+        "4": "از خروجی سمت <RELATIVE_DIRECTION> به‌سمت <TOWARD_SIGN> بروید.",
+        "5": "از خروجی <NUMBER_SIGN> در سمت <RELATIVE_DIRECTION> به‌سمت <TOWARD_SIGN> بروید.",
+        "6": "از خروجی <BRANCH_SIGN> در سمت <RELATIVE_DIRECTION> به‌سمت <TOWARD_SIGN> بروید.",
+        "7": "از خروجی <NUMBER_SIGN> در سمت <RELATIVE_DIRECTION> به <BRANCH_SIGN> به‌سمت <TOWARD_SIGN> بروید.",
+        "8": "از خروجی <NAME_SIGN> در سمت <RELATIVE_DIRECTION> بروید.",
+        "10": "از خروجی <NAME_SIGN> در سمت <RELATIVE_DIRECTION> به <BRANCH_SIGN> بروید.",
+        "12": "از خروجی <NAME_SIGN> در سمت <RELATIVE_DIRECTION> به‌سمت <TOWARD_SIGN> بروید.",
+        "14": "از خروجی <NAME_SIGN> در سمت <RELATIVE_DIRECTION> به <BRANCH_SIGN> به‌سمت <TOWARD_SIGN> بروید.",
+        "15": "از خروجی بروید.",
+        "16": "از خروجی <NUMBER_SIGN> بروید.",
+        "17": "از خروجی <BRANCH_SIGN> بروید.",
+        "18": "از خروجی <NUMBER_SIGN> به <BRANCH_SIGN> بروید.",
+        "19": "از خروجی به‌سمت <TOWARD_SIGN> بروید.",
+        "20": "از خروجی <NUMBER_SIGN> به‌سمت <TOWARD_SIGN> بروید.",
+        "21": "از خروجی <BRANCH_SIGN> به‌سمت <TOWARD_SIGN> بروید.",
+        "22": "از خروجی <NUMBER_SIGN> به <BRANCH_SIGN> به‌سمت <TOWARD_SIGN> بروید.",
+        "23": "از خروجی <NAME_SIGN> بروید.",
+        "25": "از خروجی <NAME_SIGN> به <BRANCH_SIGN> بروید.",
+        "27": "از خروجی <NAME_SIGN> به‌سمت <TOWARD_SIGN> بروید.",
+        "29": "از خروجی <NAME_SIGN> به <BRANCH_SIGN> به‌سمت <TOWARD_SIGN> بروید."
+      },
+      "relative_directions": [
+        "چپ",
+        "راست"
+      ],
+      "example_phrases": {
+        "0": [
+          "Take the exit on the left.",
+          "Take the exit on the right."
+        ],
+        "1": [
+          "Take exit 67 B-A on the right."
+        ],
+        "2": [
+          "Take the US 322 West exit on the right."
+        ],
+        "3": [
+          "Take exit 67 B-A on the right onto US 322 West."
+        ],
+        "4": [
+          "Take the exit on the right toward Lewistown."
+        ],
+        "5": [
+          "Take exit 67 B-A on the right toward Lewistown."
+        ],
+        "6": [
+          "Take the US 322 West exit on the right toward Lewistown."
+        ],
+        "7": [
+          "Take exit 67 B-A on the right onto US 322 West toward Lewistown/State College."
+        ],
+        "8": [
+          "Take the White Marsh Boulevard exit on the left."
+        ],
+        "10": [
+          "Take the White Marsh Boulevard exit on the left onto MD 43 East."
+        ],
+        "12": [
+          "Take the White Marsh Boulevard exit on the left toward White Marsh."
+        ],
+        "14": [
+          "Take the White Marsh Boulevard exit on the left onto MD 43 East toward White Marsh."
+        ],
+        "15": [
+          "Take the exit."
+        ],
+        "16": [
+          "Take exit 67 B-A."
+        ],
+        "17": [
+          "Take the US 322 West exit."
+        ],
+        "18": [
+          "Take exit 67 B-A onto US 322 West."
+        ],
+        "19": [
+          "Take the exit toward Lewistown."
+        ],
+        "20": [
+          "Take exit 67 B-A toward Lewistown."
+        ],
+        "21": [
+          "Take the US 322 West exit toward Lewistown."
+        ],
+        "22": [
+          "Take exit 67 B-A onto US 322 West toward Lewistown/State College."
+        ],
+        "23": [
+          "Take the White Marsh Boulevard exit."
+        ],
+        "25": [
+          "Take the White Marsh Boulevard exit onto MD 43 East."
+        ],
+        "27": [
+          "Take the White Marsh Boulevard exit toward White Marsh."
+        ],
+        "29": [
+          "Take the White Marsh Boulevard exit onto MD 43 East toward White Marsh."
+        ]
+      }
+    },
+    "exit_roundabout": {
+      "phrases": {
+        "0": "از میدان خارج شوید.",
+        "1": "از میدان خارج شوید و وارد <STREET_NAMES> شوید.",
+        "2": "از میدان خارج شوید و وارد <BEGIN_STREET_NAMES> شوید. سپس در <STREET_NAMES> ادامه دهید.",
+        "3": "از میدان خارج شوید و به‌سمت <TOWARD_SIGN> بروید."
+      },
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk",
+        "the stairs",
+        "the bridge",
+        "the tunnel"
+      ],
+      "example_phrases": {
+        "0": [
+          "Exit the roundabout."
+        ],
+        "1": [
+          "Exit the roundabout onto Philadelphia Road/MD 7."
+        ],
+        "2": [
+          "Exit the roundabout onto Catoctin Mountain Highway/US 15. Continue on US 15."
+        ],
+        "3": [
+          "Exit the roundabout toward Baltimore."
+        ]
+      }
+    },
+    "exit_roundabout_verbal": {
+      "phrases": {
+        "0": "از میدان خارج شوید.",
+        "1": "از میدان خارج شوید و وارد <STREET_NAMES> شوید.",
+        "2": "از میدان خارج شوید و وارد <BEGIN_STREET_NAMES> شوید.",
+        "3": "از میدان خارج شوید و به سمت <TOWARD_SIGN> بروید."
+      },
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk",
+        "the stairs",
+        "the bridge",
+        "the tunnel"
+      ],
+      "example_phrases": {
+        "0": [
+          "Exit the roundabout."
+        ],
+        "1": [
+          "Exit the roundabout onto Philadelphia Road, Maryland 7."
+        ],
+        "2": [
+          "Exit the roundabout onto Catoctin Mountain Highway, U.S. 15."
+        ],
+        "3": [
+          "Exit the roundabout toward Baltimore."
+        ]
+      }
+    },
+    "exit_verbal": {
+      "phrases": {
+        "0": "از خروجی سمت <RELATIVE_DIRECTION> بروید.",
+        "1": "از خروجی شماره <NUMBER_SIGN> در سمت <RELATIVE_DIRECTION> بروید.",
+        "2": "از خروجی <BRANCH_SIGN> در سمت <RELATIVE_DIRECTION> بروید.",
+        "3": "از خروجی شماره <NUMBER_SIGN> در سمت <RELATIVE_DIRECTION> وارد <BRANCH_SIGN> شوید.",
+        "4": "از خروجی سمت <RELATIVE_DIRECTION> به سمت <TOWARD_SIGN> بروید.",
+        "5": "از خروجی شماره <NUMBER_SIGN> در سمت <RELATIVE_DIRECTION> به سمت <TOWARD_SIGN> بروید.",
+        "6": "از خروجی <BRANCH_SIGN> در سمت <RELATIVE_DIRECTION> به سمت <TOWARD_SIGN> بروید.",
+        "7": "از خروجی شماره <NUMBER_SIGN> در سمت <RELATIVE_DIRECTION> وارد <BRANCH_SIGN> شوید و به سمت <TOWARD_SIGN> بروید.",
+        "8": "از خروجی <NAME_SIGN> در سمت <RELATIVE_DIRECTION> بروید.",
+        "10": "از خروجی <NAME_SIGN> در سمت <RELATIVE_DIRECTION> وارد <BRANCH_SIGN> شوید.",
+        "12": "از خروجی <NAME_SIGN> در سمت <RELATIVE_DIRECTION> به سمت <TOWARD_SIGN> بروید.",
+        "14": "از خروجی <NAME_SIGN> در سمت <RELATIVE_DIRECTION> وارد <BRANCH_SIGN> شوید و به سمت <TOWARD_SIGN> بروید.",
+        "15": "از خروجی خارج شوید.",
+        "16": "از خروجی شماره <NUMBER_SIGN> بروید.",
+        "17": "از خروجی <BRANCH_SIGN> بروید.",
+        "18": "از خروجی شماره <NUMBER_SIGN> وارد <BRANCH_SIGN> شوید.",
+        "19": "از خروجی به سمت <TOWARD_SIGN> بروید.",
+        "20": "از خروجی شماره <NUMBER_SIGN> به سمت <TOWARD_SIGN> بروید.",
+        "21": "از خروجی <BRANCH_SIGN> به سمت <TOWARD_SIGN> بروید.",
+        "22": "از خروجی شماره <NUMBER_SIGN> وارد <BRANCH_SIGN> شوید و به سمت <TOWARD_SIGN> بروید.",
+        "23": "از خروجی <NAME_SIGN> بروید.",
+        "25": "از خروجی <NAME_SIGN> وارد <BRANCH_SIGN> شوید.",
+        "27": "از خروجی <NAME_SIGN> به سمت <TOWARD_SIGN> بروید.",
+        "29": "از خروجی <NAME_SIGN> وارد <BRANCH_SIGN> شوید و به سمت <TOWARD_SIGN> بروید."
+      },
+      "relative_directions": [
+        "چپ",
+        "راست"
+      ],
+      "example_phrases": {
+        "0": [
+          "Take the exit on the left.",
+          "Take the exit on the right."
+        ],
+        "1": [
+          "Take exit 67 B-A on the right."
+        ],
+        "2": [
+          "Take the U.S. 3 22 West exit on the right."
+        ],
+        "3": [
+          "Take exit 67 B-A on the right onto U.S. 3 22 West."
+        ],
+        "4": [
+          "Take the exit on the right toward Lewistown."
+        ],
+        "5": [
+          "Take exit 67 B-A on the right toward Lewistown."
+        ],
+        "6": [
+          "Take the U.S. 3 22 West exit on the right toward Lewistown."
+        ],
+        "7": [
+          "Take exit 67 B-A on the right onto U.S. 3 22 West toward Lewistown, State College."
+        ],
+        "8": [
+          "Take the White Marsh Boulevard exit on the left."
+        ],
+        "10": [
+          "Take the White Marsh Boulevard exit on the left onto Maryland 43 East."
+        ],
+        "12": [
+          "Take the White Marsh Boulevard exit on the left toward White Marsh."
+        ],
+        "14": [
+          "Take the White Marsh Boulevard exit on the left onto Maryland 43 East toward White Marsh."
+        ],
+        "15": [
+          "Take the exit."
+        ],
+        "16": [
+          "Take exit 67 B-A."
+        ],
+        "17": [
+          "Take the US 322 West exit."
+        ],
+        "18": [
+          "Take exit 67 B-A onto US 322 West."
+        ],
+        "19": [
+          "Take the exit toward Lewistown."
+        ],
+        "20": [
+          "Take exit 67 B-A toward Lewistown."
+        ],
+        "21": [
+          "Take the US 322 West exit toward Lewistown."
+        ],
+        "22": [
+          "Take exit 67 B-A onto US 322 West toward Lewistown/State College."
+        ],
+        "23": [
+          "Take the White Marsh Boulevard exit."
+        ],
+        "25": [
+          "Take the White Marsh Boulevard exit onto MD 43 East."
+        ],
+        "27": [
+          "Take the White Marsh Boulevard exit toward White Marsh."
+        ],
+        "29": [
+          "Take the White Marsh Boulevard exit onto MD 43 East toward White Marsh."
+        ]
+      }
+    },
+    "exit_visual": {
+      "phrases": {
+        "0": "از خروجی <EXIT_NUMBERS> خارج شوید"
+      },
+      "example_phrases": {
+        "0": [
+          "Exit 1A"
+        ]
+      }
+    },
+    "keep": {
+      "phrases": {
+        "0": "در مسیر انشعاب به سمت <RELATIVE_DIRECTION> بمانید.",
+        "1": "برای گرفتن خروجی <NUMBER_SIGN> در مسیر <RELATIVE_DIRECTION> بمانید.",
+        "2": "برای رفتن به <STREET_NAMES> در مسیر <RELATIVE_DIRECTION> بمانید.",
+        "3": "برای گرفتن خروجی <NUMBER_SIGN> به <STREET_NAMES> در مسیر <RELATIVE_DIRECTION> بمانید.",
+        "4": "در مسیر <RELATIVE_DIRECTION> به‌سمت <TOWARD_SIGN> بمانید.",
+        "5": "برای گرفتن خروجی <NUMBER_SIGN> به‌سمت <TOWARD_SIGN> در مسیر <RELATIVE_DIRECTION> بمانید.",
+        "6": "برای رفتن به <STREET_NAMES> به‌سمت <TOWARD_SIGN> در مسیر <RELATIVE_DIRECTION> بمانید.",
+        "7": "برای گرفتن خروجی <NUMBER_SIGN> به <STREET_NAMES> به‌سمت <TOWARD_SIGN> در مسیر <RELATIVE_DIRECTION> بمانید."
+      },
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk",
+        "the stairs",
+        "the bridge",
+        "the tunnel"
+      ],
+      "relative_directions": [
+        "چپ",
+        "مستقیم",
+        "راست"
+      ],
+      "example_phrases": {
+        "0": [
+          "Keep left at the fork.",
+          "Keep straight at the fork.",
+          "Keep right at the fork."
+        ],
+        "1": [
+          "Keep right to take exit 62."
+        ],
+        "2": [
+          "Keep right to take I 895 South."
+        ],
+        "3": [
+          "Keep right to take exit 62 onto I 895 South."
+        ],
+        "4": [
+          "Keep right toward Annapolis."
+        ],
+        "5": [
+          "Keep right to take exit 62 toward Annapolis."
+        ],
+        "6": [
+          "Keep right to take I 895 South toward Annapolis."
+        ],
+        "7": [
+          "Keep right to take exit 62 onto I 895 South toward Annapolis."
+        ]
+      }
+    },
+    "keep_to_stay_on": {
+      "phrases": {
+        "0": "برای ماندن در <STREET_NAMES> در مسیر <RELATIVE_DIRECTION> بمانید.",
+        "1": "برای گرفتن خروجی <NUMBER_SIGN> و ماندن در <STREET_NAMES> در مسیر <RELATIVE_DIRECTION> بمانید.",
+        "2": "برای ماندن در <STREET_NAMES> به‌سمت <TOWARD_SIGN> در مسیر <RELATIVE_DIRECTION> بمانید.",
+        "3": "برای گرفتن خروجی <NUMBER_SIGN> و ماندن در <STREET_NAMES> به‌سمت <TOWARD_SIGN> در مسیر <RELATIVE_DIRECTION> بمانید."
+      },
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk",
+        "the stairs",
+        "the bridge",
+        "the tunnel"
+      ],
+      "relative_directions": [
+        "چپ",
+        "مستقیم",
+        "راست"
+      ],
+      "example_phrases": {
+        "0": [
+          "Keep left to stay on I 95 South.",
+          "Keep straight to stay on I 95 South.",
+          "Keep right to stay on I 95 South."
+        ],
+        "1": [
+          "Keep left to take exit 62 to stay on I 95 South."
+        ],
+        "2": [
+          "Keep left to stay on I 95 South toward Baltimore."
+        ],
+        "3": [
+          "Keep left to take exit 62 to stay on I 95 South toward Baltimore."
+        ]
+      }
+    },
+    "keep_to_stay_on_verbal": {
+        "phrases": {
+          "0": "برای ماندن در <STREET_NAMES> در مسیر <RELATIVE_DIRECTION> بمانید.",
+          "1": "برای گرفتن خروجی <NUMBER_SIGN> و ماندن در <STREET_NAMES> در مسیر <RELATIVE_DIRECTION> بمانید.",
+          "2": "برای ماندن در <STREET_NAMES> به‌سمت <TOWARD_SIGN> در مسیر <RELATIVE_DIRECTION> بمانید.",
+          "3": "برای گرفتن خروجی <NUMBER_SIGN> و ماندن در <STREET_NAMES> به‌سمت <TOWARD_SIGN> در مسیر <RELATIVE_DIRECTION> بمانید."
+        },
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk",
+        "the stairs",
+        "the bridge",
+        "the tunnel"
+      ],
+      "relative_directions": [
+        "چپ",
+        "مستقیم",
+        "راست"
+      ],
+      "example_phrases": {
+        "0": [
+          "Keep left to stay on Interstate 95 South.",
+          "Keep straight to stay on Interstate 95 South.",
+          "Keep right to stay on Interstate 95 South."
+        ],
+        "1": [
+          "Keep left to take exit 62 to stay on Interstate 95 South."
+        ],
+        "2": [
+          "Keep left to stay on I 95 South toward Baltimore."
+        ],
+        "3": [
+          "Keep left to take exit 62 to stay on Interstate 95 South toward Baltimore."
+        ]
+      }
+    },
+    "keep_verbal": {
+      "phrases": {
+        "0": "در مسیر انشعاب به سمت <RELATIVE_DIRECTION> بمانید.",
+        "1": "برای گرفتن خروجی <NUMBER_SIGN> در مسیر <RELATIVE_DIRECTION> بمانید.",
+        "2": "برای رفتن به <STREET_NAMES> در مسیر <RELATIVE_DIRECTION> بمانید.",
+        "3": "برای گرفتن خروجی <NUMBER_SIGN> به <STREET_NAMES> در مسیر <RELATIVE_DIRECTION> بمانید.",
+        "4": "در مسیر <RELATIVE_DIRECTION> به‌سمت <TOWARD_SIGN> بمانید.",
+        "5": "برای گرفتن خروجی <NUMBER_SIGN> به‌سمت <TOWARD_SIGN> در مسیر <RELATIVE_DIRECTION> بمانید.",
+        "6": "برای رفتن به <STREET_NAMES> به‌سمت <TOWARD_SIGN> در مسیر <RELATIVE_DIRECTION> بمانید.",
+        "7": "برای گرفتن خروجی <NUMBER_SIGN> به <STREET_NAMES> به‌سمت <TOWARD_SIGN> در مسیر <RELATIVE_DIRECTION> بمانید."
+      },
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk",
+        "the stairs",
+        "the bridge",
+        "the tunnel"
+      ],
+      "relative_directions": [
+        "چپ",
+        "مستقیم",
+        "راست"
+      ],
+      "example_phrases": {
+        "0": [
+          "Keep left at the fork.",
+          "Keep straight at the fork.",
+          "Keep right at the fork."
+        ],
+        "1": [
+          "Keep right to take exit 62."
+        ],
+        "2": [
+          "Keep right to take Interstate 8 95 South."
+        ],
+        "3": [
+          "Keep right to take exit 62 onto Interstate 8 95 South."
+        ],
+        "4": [
+          "Keep right toward Annapolis."
+        ],
+        "5": [
+          "Keep right to take exit 62 toward Annapolis."
+        ],
+        "6": [
+          "Keep right to take Interstate 8 95 South toward Annapolis."
+        ],
+        "7": [
+          "Keep right to take exit 62 onto Interstate 8 95 South toward Annapolis."
+        ]
+      }
+    },
+    "merge": {
+      "phrases": {
+        "0": "Merge.",
+        "1": "Merge <RELATIVE_DIRECTION>.",
+        "2": "Merge onto <STREET_NAMES>.",
+        "3": "Merge <RELATIVE_DIRECTION> onto <STREET_NAMES>.",
+        "4": "Merge toward <TOWARD_SIGN>.",
+        "5": "Merge <RELATIVE_DIRECTION> toward <TOWARD_SIGN>."
+      },
+      "relative_directions": [
+        "چپ",
+        "راست"
+      ],
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk",
+        "the stairs",
+        "the bridge",
+        "the tunnel"
+      ],
+      "example_phrases": {
+        "0": [
+          "Merge."
+        ],
+        "1": [
+          "Merge left."
+        ],
+        "2": [
+          "Merge onto I 76 West/Pennsylvania Turnpike."
+        ],
+        "3": [
+          "Merge right onto I 83 South."
+        ],
+        "4": [
+          "Merge toward Baltimore."
+        ],
+        "5": [
+          "Merge right toward Baltimore."
+        ]
+      }
+    },
+    "merge_verbal": {
+      "phrases": {
+        "0": "به مسیر بپیوندید.",
+        "1": "به مسیر بپیوندید و به سمت <RELATIVE_DIRECTION> بروید.",
+        "2": "به <STREET_NAMES> بپیوندید.",
+        "3": "به مسیر بپیوندید و به سمت <RELATIVE_DIRECTION> وارد <STREET_NAMES> شوید.",
+        "4": "به مسیر بپیوندید و به سمت <TOWARD_SIGN> بروید.",
+        "5": "به مسیر بپیوندید و به سمت <RELATIVE_DIRECTION> به سمت <TOWARD_SIGN> بروید."
+      },
+      "relative_directions": [
+        "چپ",
+        "راست"
+      ],
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk",
+        "the stairs",
+        "the bridge",
+        "the tunnel"
+      ],
+      "example_phrases": {
+        "0": [
+          "Merge."
+        ],
+        "1": [
+          "Merge left."
+        ],
+        "2": [
+          "Merge onto I 76 West/Pennsylvania Turnpike."
+        ],
+        "3": [
+          "Merge right onto I 83 South."
+        ],
+        "4": [
+          "Merge toward Baltimore."
+        ],
+        "5": [
+          "Merge right toward Baltimore."
+        ]
+      }
+    },
+    "post_transition_transit_verbal": {
+      "phrases": {
+        "0": "Travel <TRANSIT_STOP_COUNT> <TRANSIT_STOP_COUNT_LABEL>."
+      },
+      "transit_stop_count_labels": {
+        "one": "stop",
+        "other": "stops"
+      },
+      "example_phrases": {
+        "0": [
+          "Travel 1 stop.",
+          "Travel 3 stops."
+        ]
+      }
+    },
+    "post_transition_verbal": {
+      "phrases": {
+        "0": "<LENGTH> ادامه دهید.",
+        "1": "در مسیر <STREET_NAMES> برای <LENGTH> ادامه دهید."
+      },
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk",
+        "the stairs",
+        "the bridge",
+        "the tunnel"
+      ],
+      "metric_lengths": [
+        "<KILOMETERS> کیلومتر",
+        "۱ کیلومتر",
+        "<METERS> متر",
+        "کمتر از ۱۰ متر"
+      ],
+      "us_customary_lengths": [
+        "<MILES> miles",
+        "1 mile",
+        "a half mile",
+        "a quarter mile",
+        "<FEET> feet",
+        "less than 10 feet"
+      ],
+      "example_phrases": {
+        "0": [
+          "Continue for 300 feet.",
+          "Continue for 9 miles."
+        ],
+        "1": [
+          "Continue on Pennsylvania 7 43 for 6.2 miles.",
+          "Continue on Main Street, Vermont 30 for 1 tenth of a mile."
+        ]
+      }
+    },
+    "ramp": {
+      "phrases": {
+        "0": "از رمپ سمت <RELATIVE_DIRECTION> بروید.",
+        "1": "از رمپ <BRANCH_SIGN> در سمت <RELATIVE_DIRECTION> بروید.",
+        "2": "از رمپ سمت <RELATIVE_DIRECTION> به‌سمت <TOWARD_SIGN> بروید.",
+        "3": "از رمپ <BRANCH_SIGN> در سمت <RELATIVE_DIRECTION> به‌سمت <TOWARD_SIGN> بروید.",
+        "4": "از رمپ <NAME_SIGN> در سمت <RELATIVE_DIRECTION> بروید.",
+        "5": "به سمت <RELATIVE_DIRECTION> بپیچید و وارد رمپ شوید.",
+        "6": "به سمت <RELATIVE_DIRECTION> بپیچید و وارد رمپ <BRANCH_SIGN> شوید.",
+        "7": "به سمت <RELATIVE_DIRECTION> بپیچید و وارد رمپ به‌سمت <TOWARD_SIGN> شوید.",
+        "8": "به سمت <RELATIVE_DIRECTION> بپیچید و وارد رمپ <BRANCH_SIGN> به‌سمت <TOWARD_SIGN> شوید.",
+        "9": "به سمت <RELATIVE_DIRECTION> بپیچید و وارد رمپ <NAME_SIGN> شوید.",
+        "10": "وارد رمپ شوید.",
+        "11": "وارد رمپ <BRANCH_SIGN> شوید.",
+        "12": "وارد رمپ به‌سمت <TOWARD_SIGN> شوید.",
+        "13": "وارد رمپ <BRANCH_SIGN> به‌سمت <TOWARD_SIGN> شوید.",
+        "14": "وارد رمپ <NAME_SIGN> شوید."
+      },
+      "relative_directions": [
+        "چپ",
+        "راست"
+      ],
+      "example_phrases": {
+        "0": [
+          "Take the ramp on the left.",
+          "Take the ramp on the right."
+        ],
+        "1": [
+          "Take the I 95 ramp on the right."
+        ],
+        "2": [
+          "Take the ramp on the left toward JFK."
+        ],
+        "3": [
+          "Take the South Conduit Avenue ramp on the left toward JFK."
+        ],
+        "4": [
+          "Take the Gettysburg Pike ramp on the right."
+        ],
+        "5": [
+          "Turn left to take the ramp.",
+          "Turn right to take the ramp."
+        ],
+        "6": [
+          "Turn left to take the PA 283 West ramp."
+        ],
+        "7": [
+          "Turn left to take the ramp toward Harrisburg/Harrisburg International Airport."
+        ],
+        "8": [
+          "Turn left to take the PA 283 West ramp toward Harrisburg/Harrisburg International Airport."
+        ],
+        "9": [
+          "Turn right to take the Gettysburg Pike ramp."
+        ],
+        "10": [
+          "Take the ramp."
+        ],
+        "11": [
+          "Take the I 95 ramp."
+        ],
+        "12": [
+          "Take the ramp toward JFK."
+        ],
+        "13": [
+          "Take the Soutch Conduit Avenue ramp toward JFK."
+        ],
+        "14": [
+          "Take the Gettysburg ramp."
+        ]
+      }
+    },
+    "ramp_straight": {
+      "phrases": {
+        "0": "برای رفتن به رمپ مستقیم ادامه دهید.",
+        "1": "برای رفتن به رمپ <BRANCH_SIGN> مستقیم ادامه دهید.",
+        "2": "برای رفتن به رمپ به‌سمت <TOWARD_SIGN> مستقیم ادامه دهید.",
+        "3": "برای رفتن به رمپ <BRANCH_SIGN> به‌سمت <TOWARD_SIGN> مستقیم ادامه دهید.",
+        "4": "برای رفتن به رمپ <NAME_SIGN> مستقیم ادامه دهید."
+      },
+      "example_phrases": {
+        "0": [
+          "Stay straight to take the ramp."
+        ],
+        "1": [
+          "Stay straight to take the US 322 East ramp."
+        ],
+        "2": [
+          "Stay straight to take the ramp toward Hershey."
+        ],
+        "3": [
+          "Stay straight to take the US 322 East/US 422 East/US 522 East/US 622 East ramp toward Hershey/Palmdale/Palmyra/Campbelltown."
+        ],
+        "4": [
+          "Stay straight to take the Gettysburg Pike ramp."
+        ]
+      }
+    },
+    "ramp_straight_verbal": {
+      "phrases": {
+        "0": "برای رفتن به رمپ مستقیم ادامه دهید.",
+        "1": "برای رفتن به رمپ <BRANCH_SIGN> مستقیم ادامه دهید.",
+        "2": "برای رفتن به رمپ به‌سمت <TOWARD_SIGN> مستقیم ادامه دهید.",
+        "3": "برای رفتن به رمپ <BRANCH_SIGN> به‌سمت <TOWARD_SIGN> مستقیم ادامه دهید.",
+        "4": "برای رفتن به رمپ <NAME_SIGN> مستقیم ادامه دهید."
+      },
+      "example_phrases": {
+        "0": [
+          "Stay straight to take the ramp."
+        ],
+        "1": [
+          "Stay straight to take the U.S. 3 22 East ramp."
+        ],
+        "2": [
+          "Stay straight to take the ramp toward Hershey."
+        ],
+        "3": [
+          "Stay straight to take the U.S. 3 22 East, U.S. 4 22 East ramp toward Hershey, Palmdale."
+        ],
+        "4": [
+          "Stay straight to take the Gettysburg Pike ramp."
+        ]
+      }
+    },
+    "ramp_verbal": {
+      "phrases": {
+        "0": "از رمپ سمت <RELATIVE_DIRECTION> بروید.",
+        "1": "از رمپ <BRANCH_SIGN> در سمت <RELATIVE_DIRECTION> بروید.",
+        "2": "از رمپ سمت <RELATIVE_DIRECTION> به‌سمت <TOWARD_SIGN> بروید.",
+        "3": "از رمپ <BRANCH_SIGN> در سمت <RELATIVE_DIRECTION> به‌سمت <TOWARD_SIGN> بروید.",
+        "4": "از رمپ <NAME_SIGN> در سمت <RELATIVE_DIRECTION> بروید.",
+        "5": "به سمت <RELATIVE_DIRECTION> بپیچید و وارد رمپ شوید.",
+        "6": "به سمت <RELATIVE_DIRECTION> بپیچید و وارد رمپ <BRANCH_SIGN> شوید.",
+        "7": "به سمت <RELATIVE_DIRECTION> بپیچید و وارد رمپ به‌سمت <TOWARD_SIGN> شوید.",
+        "8": "به سمت <RELATIVE_DIRECTION> بپیچید و وارد رمپ <BRANCH_SIGN> به‌سمت <TOWARD_SIGN> شوید.",
+        "9": "به سمت <RELATIVE_DIRECTION> بپیچید و وارد رمپ <NAME_SIGN> شوید.",
+        "10": "وارد رمپ شوید.",
+        "11": "وارد رمپ <BRANCH_SIGN> شوید.",
+        "12": "وارد رمپ به‌سمت <TOWARD_SIGN> شوید.",
+        "13": "وارد رمپ <BRANCH_SIGN> به‌سمت <TOWARD_SIGN> شوید.",
+        "14": "وارد رمپ <NAME_SIGN> شوید."
+      },
+      "relative_directions": [
+        "چپ",
+        "راست"
+      ],
+      "example_phrases": {
+        "0": [
+          "Take the ramp on the left.",
+          "Take the ramp on the right."
+        ],
+        "1": [
+          "Take the Interstate 95 ramp on the right."
+        ],
+        "2": [
+          "Take the ramp on the left toward JFK."
+        ],
+        "3": [
+          "Take the South Conduit Avenue ramp on the left toward JFK."
+        ],
+        "4": [
+          "Take the Gettysburg Pike ramp on the right."
+        ],
+        "5": [
+          "Turn left to take the ramp.",
+          "Turn right to take the ramp."
+        ],
+        "6": [
+          "Turn left to take the Pennsylvania 2 83 West ramp."
+        ],
+        "7": [
+          "Turn left to take the ramp toward Harrisburg/Harrisburg International Airport."
+        ],
+        "8": [
+          "Turn left to take the Pennsylvania 2 83 West ramp toward Harrisburg, Harrisburg International Airport."
+        ],
+        "9": [
+          "Turn right to take the Gettysburg Pike ramp."
+        ],
+        "10": [
+          "Take the ramp."
+        ],
+        "11": [
+          "Take the Interstate 95 ramp."
+        ],
+        "12": [
+          "Take the ramp toward JFK."
+        ],
+        "13": [
+          "Take the South Conduit Avenue ramp toward JFK."
+        ],
+        "14": [
+          "Take the Gettysburg Pike ramp."
+        ]
+      }
+    },
+    "sharp": {
+      "phrases": {
+        "0": "کاملا به <RELATIVE_DIRECTION> بپیچید.",
+        "1": "کاملا به <RELATIVE_DIRECTION> بپیچید و وارد <STREET_NAMES> شوید.",
+        "2": "کاملا به <RELATIVE_DIRECTION> بپیچید و وارد <BEGIN_STREET_NAMES> شوید. سپس در <STREET_NAMES> ادامه دهید.",
+        "3": "کاملا به <RELATIVE_DIRECTION> بپیچید تا در <STREET_NAMES> بمانید.",
+        "4": "در <JUNCTION_NAME> کاملا به <RELATIVE_DIRECTION> بپیچید.",
+        "5": "کاملا به <RELATIVE_DIRECTION> بپیچید و به‌سمت <TOWARD_SIGN> بروید."
+      },
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk",
+        "the stairs",
+        "the bridge",
+        "the tunnel"
+      ],
+      "relative_directions": [
+        "چپ",
+        "راست"
+      ],
+      "example_phrases": {
+        "0": [
+          "Make a sharp left."
+        ],
+        "1": [
+          "Make a sharp right onto Flatbush Avenue."
+        ],
+        "2": [
+          "Make a sharp left onto North Bond Street/US 1 Business/MD 924. Continue on MD 924."
+        ],
+        "3": [
+          "Make a sharp right to stay on Sunstone Drive."
+        ],
+        "4": [
+          "Make a sharp right at Mannenbashi East."
+        ],
+        "5": [
+          "Make a sharp left toward Baltimore."
+        ]
+      }
+    },
+    "sharp_verbal": {
+      "phrases": {
+        "0": "کاملا به <RELATIVE_DIRECTION> بپیچید.",
+        "1": "کاملا به <RELATIVE_DIRECTION> بپیچید و وارد <STREET_NAMES> شوید.",
+        "2": "کاملا به <RELATIVE_DIRECTION> بپیچید و وارد <BEGIN_STREET_NAMES> شوید.",
+        "3": "کاملا به <RELATIVE_DIRECTION> بپیچید تا در <STREET_NAMES> بمانید.",
+        "4": "در <JUNCTION_NAME> کاملا به <RELATIVE_DIRECTION> بپیچید.",
+        "5": "کاملا به <RELATIVE_DIRECTION> بپیچید و به‌سمت <TOWARD_SIGN> بروید."
+      },
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk",
+        "the stairs",
+        "the bridge",
+        "the tunnel"
+      ],
+      "relative_directions": [
+        "چپ",
+        "راست"
+      ],
+      "example_phrases": {
+        "0": [
+          "Make a sharp left."
+        ],
+        "1": [
+          "Make a sharp right onto Flatbush Avenue."
+        ],
+        "2": [
+          "Make a sharp left onto North Bond Street, U.S. 1 Business."
+        ],
+        "3": [
+          "Make a sharp right to stay on Sunstone Drive."
+        ],
+        "4": [
+          "Make a sharp right at Mannenbashi East."
+        ],
+        "5": [
+          "Make a sharp left toward Baltimore."
+        ]
+      }
+    },
+    "start": {
+      "phrases": {
+        "0": "به سمت <CARDINAL_DIRECTION> حرکت کنید.",
+        "1": "به سمت <CARDINAL_DIRECTION> در <STREET_NAMES> حرکت کنید.",
+        "2": "به سمت <CARDINAL_DIRECTION> در <BEGIN_STREET_NAMES> حرکت کنید. سپس در <STREET_NAMES> ادامه دهید.",
+        "4": "به سمت <CARDINAL_DIRECTION> برانید.",
+        "5": "به سمت <CARDINAL_DIRECTION> در <STREET_NAMES> برانید.",
+        "6": "به سمت <CARDINAL_DIRECTION> در <BEGIN_STREET_NAMES> برانید. سپس در <STREET_NAMES> ادامه دهید.",
+        "8": "به سمت <CARDINAL_DIRECTION> حرکت کنید.",
+        "9": "به سمت <CARDINAL_DIRECTION> در <STREET_NAMES> حرکت کنید.",
+        "10": "به سمت <CARDINAL_DIRECTION> در <BEGIN_STREET_NAMES> حرکت کنید. سپس در <STREET_NAMES> ادامه دهید.",
+        "16": "با دوچرخه به سمت <CARDINAL_DIRECTION> حرکت کنید.",
+        "17": "با دوچرخه به سمت <CARDINAL_DIRECTION> در <STREET_NAMES> حرکت کنید.",
+        "18": "با دوچرخه به سمت <CARDINAL_DIRECTION> در <BEGIN_STREET_NAMES> حرکت کنید. سپس در <STREET_NAMES> ادامه دهید."
+      },
+      "cardinal_directions": [
+        "شمال",
+        "شمال‌شرقی",
+        "شرق",
+        "جنوب‌شرقی",
+        "جنوب",
+        "جنوب‌غربی",
+        "غرب",
+        "شمال‌غربی"
+      ],
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk",
+        "the stairs",
+        "the bridge",
+        "the tunnel"
+      ],
+      "example_phrases": {
+        "0": [
+          "Head east.",
+          "Head north."
+        ],
+        "1": [
+          "Head southwest on 5th Avenue.",
+          "Head west on the walkway",
+          "Head east on the cycleway",
+          "Head north on the mountain bike trail"
+        ],
+        "2": [
+          "Head south on North Prince Street/US 222/PA 272. Continue on US 222/PA 272."
+        ],
+        "4": [
+          "Drive east.",
+          "Drive north."
+        ],
+        "5": [
+          "Drive southwest on 5th Avenue."
+        ],
+        "6": [
+          "Drive south on North Prince Street/US 222/PA 272. Continue on US 222/PA 272."
+        ],
+        "8": [
+          "Walk east.",
+          "Walk north."
+        ],
+        "9": [
+          "Walk southwest on 5th Avenue.",
+          "Walk west on the walkway"
+        ],
+        "10": [
+          "Walk south on North Prince Street/US 222/PA 272. Continue on US 222/PA 272."
+        ],
+        "16": [
+          "Bike east.",
+          "Bike north."
+        ],
+        "17": [
+          "Bike southwest on 5th Avenue.",
+          "Bike east on the cycleway",
+          "Bike north on the mountain bike trail"
+        ],
+        "18": [
+          "Bike south on North Prince Street/US 222/PA 272. Continue on US 222/PA 272."
+        ]
+      }
+    },
+    "start_verbal": {
+      "phrases": {
+        "0": "به سمت <CARDINAL_DIRECTION> حرکت کنید.",
+        "1": "به سمت <CARDINAL_DIRECTION> به مدت <LENGTH> حرکت کنید.",
+        "2": "به سمت <CARDINAL_DIRECTION> در <STREET_NAMES> حرکت کنید.",
+        "3": "به سمت <CARDINAL_DIRECTION> در <STREET_NAMES> به مدت <LENGTH> حرکت کنید.",
+        "4": "به سمت <CARDINAL_DIRECTION> در <BEGIN_STREET_NAMES> حرکت کنید.",
+        "5": "به سمت <CARDINAL_DIRECTION> برانید.",
+        "6": "به سمت <CARDINAL_DIRECTION> به مدت <LENGTH> برانید.",
+        "7": "به سمت <CARDINAL_DIRECTION> در <STREET_NAMES> برانید.",
+        "8": "به سمت <CARDINAL_DIRECTION> در <STREET_NAMES> به مدت <LENGTH> برانید.",
+        "9": "به سمت <CARDINAL_DIRECTION> در <BEGIN_STREET_NAMES> برانید.",
+        "10": "به سمت <CARDINAL_DIRECTION> حرکت کنید.",
+        "11": "به سمت <CARDINAL_DIRECTION> به مدت <LENGTH> حرکت کنید.",
+        "12": "به سمت <CARDINAL_DIRECTION> در <STREET_NAMES> حرکت کنید.",
+        "13": "به سمت <CARDINAL_DIRECTION> در <STREET_NAMES> به مدت <LENGTH> حرکت کنید.",
+        "14": "به سمت <CARDINAL_DIRECTION> در <BEGIN_STREET_NAMES> حرکت کنید.",
+        "15": "با دوچرخه به سمت <CARDINAL_DIRECTION> حرکت کنید.",
+        "16": "با دوچرخه به سمت <CARDINAL_DIRECTION> به مدت <LENGTH> حرکت کنید.",
+        "17": "با دوچرخه به سمت <CARDINAL_DIRECTION> در <STREET_NAMES> حرکت کنید.",
+        "18": "با دوچرخه به سمت <CARDINAL_DIRECTION> در <STREET_NAMES> به مدت <LENGTH> حرکت کنید.",
+        "19": "با دوچرخه به سمت <CARDINAL_DIRECTION> در <BEGIN_STREET_NAMES> حرکت کنید."
+      },
+      "cardinal_directions": [
+        "شمال",
+        "شمال‌شرقی",
+        "شرق",
+        "جنوب‌شرقی",
+        "جنوب",
+        "جنوب‌غربی",
+        "غرب",
+        "شمال‌غربی"
+      ],
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk",
+        "the stairs",
+        "the bridge",
+        "the tunnel"
+      ],
+      "metric_lengths": [
+        "<KILOMETERS> کیلومتر",
+        "1 کیلومتر",
+        "<METERS> متر",
+        "کمتر از 10 متر"
+      ],
+      "us_customary_lengths": [
+        "<MILES> miles",
+        "1 mile",
+        "a half mile",
+        "a quarter mile",
+        "<FEET> feet",
+        "less than 10 feet"
+      ],
+      "example_phrases": {
+        "0": [
+          "Head east.",
+          "Head north."
+        ],
+        "1": [
+          "Head east for a half mile.",
+          "Head north for 1 kilometer."
+        ],
+        "2": [
+          "Head southwest on 5th Avenue."
+        ],
+        "3": [
+          "Head southwest on 5th Avenue for 1 tenth of a mile."
+        ],
+        "4": [
+          "Head south on North Prince Street, U.S. 2 22."
+        ],
+        "5": [
+          "Drive east.",
+          "Drive north."
+        ],
+        "6": [
+          "Drive east for a half mile.",
+          "Drive north for 1 kilometer."
+        ],
+        "7": [
+          "Drive southwest on 5th Avenue."
+        ],
+        "8": [
+          "Drive southwest on 5th Avenue for 1 tenth of a mile."
+        ],
+        "9": [
+          "Drive south on North Prince Street, U.S. 2 22."
+        ],
+        "10": [
+          "Walk east.",
+          "Walk north."
+        ],
+        "11": [
+          "Walk east for a half mile.",
+          "Walk north for 1 kilometer."
+        ],
+        "12": [
+          "Walk southwest on 5th Avenue."
+        ],
+        "13": [
+          "Walk southwest on 5th Avenue for 1 tenth of a mile."
+        ],
+        "14": [
+          "Walk south on North Prince Street, U.S. 2 22."
+        ],
+        "15": [
+          "Bike east.",
+          "Bike north."
+        ],
+        "16": [
+          "Bike east for a half mile.",
+          "Bike north for 1 kilometer."
+        ],
+        "17": [
+          "Bike southwest on 5th Avenue."
+        ],
+        "18": [
+          "Bike southwest on 5th Avenue for 1 tenth of a mile."
+        ],
+        "19": [
+          "Bike south on North Prince Street, U.S. 2 22."
+        ]
+      }
+    },
+    "transit": {
+      "phrases": {
+        "0": "Take the <TRANSIT_NAME>. (<TRANSIT_STOP_COUNT> <TRANSIT_STOP_COUNT_LABEL>)",
+        "1": "Take the <TRANSIT_NAME> toward <TRANSIT_HEADSIGN>. (<TRANSIT_STOP_COUNT> <TRANSIT_STOP_COUNT_LABEL>)"
+      },
+      "empty_transit_name_labels": [
+        "tram",
+        "metro",
+        "train",
+        "bus",
+        "ferry",
+        "cable car",
+        "gondola",
+        "funicular"
+      ],
+      "transit_stop_count_labels": {
+        "one": "stop",
+        "other": "stops"
+      },
+      "example_phrases": {
+        "0": [
+          "Take the New Haven. (1 stop)",
+          "Take the metro. (2 stops)",
+          "Take the bus. (12 stops)"
+        ],
+        "1": [
+          "Take the F toward JAMAICA - 179 ST. (10 stops)",
+          "Take the ferry toward Staten Island. (1 stop)"
+        ]
+      }
+    },
+    "transit_connection_destination": {
+      "phrases": {
+        "0": "Exit the station.",
+        "1": "Exit the <TRANSIT_STOP>.",
+        "2": "Exit the <TRANSIT_STOP> <STATION_LABEL>."
+      },
+      "station_label": "Station",
+      "example_phrases": {
+        "0": [
+          "Exit the station."
+        ],
+        "1": [
+          "Exit the Embarcadero Station."
+        ],
+        "2": [
+          "Exit the 8 St - NYU Station."
+        ]
+      }
+    },
+    "transit_connection_destination_verbal": {
+      "phrases": {
+        "0": "Exit the station.",
+        "1": "Exit the <TRANSIT_STOP>.",
+        "2": "Exit the <TRANSIT_STOP> <STATION_LABEL>."
+      },
+      "station_label": "Station",
+      "example_phrases": {
+        "0": [
+          "Exit the station."
+        ],
+        "1": [
+          "Exit the Embarcadero Station."
+        ],
+        "2": [
+          "Exit the 8 St - NYU Station."
+        ]
+      }
+    },
+    "transit_connection_start": {
+      "phrases": {
+        "0": "Enter the station.",
+        "1": "Enter the <TRANSIT_STOP>.",
+        "2": "Enter the <TRANSIT_STOP> <STATION_LABEL>."
+      },
+      "station_label": "Station",
+      "example_phrases": {
+        "0": [
+          "Enter the station."
+        ],
+        "1": [
+          "Enter the Embarcadero Station."
+        ],
+        "2": [
+          "Enter the 8 St - NYU Station."
+        ]
+      }
+    },
+    "transit_connection_start_verbal": {
+      "phrases": {
+        "0": "Enter the station.",
+        "1": "Enter the <TRANSIT_STOP>.",
+        "2": "Enter the <TRANSIT_STOP> <STATION_LABEL>."
+      },
+      "station_label": "Station",
+      "example_phrases": {
+        "0": [
+          "Enter the station."
+        ],
+        "1": [
+          "Enter the Embarcadero Station."
+        ],
+        "2": [
+          "Enter the 8 St - NYU Station."
+        ]
+      }
+    },
+    "transit_connection_transfer": {
+      "phrases": {
+        "0": "Transfer at the station.",
+        "1": "Transfer at the <TRANSIT_STOP>.",
+        "2": "Transfer at the <TRANSIT_STOP> <STATION_LABEL>."
+      },
+      "station_label": "Station",
+      "example_phrases": {
+        "0": [
+          "Transfer at the station."
+        ],
+        "1": [
+          "Transfer at the Embarcadero Station."
+        ],
+        "2": [
+          "Transfer at the 8 St - NYU Station."
+        ]
+      }
+    },
+    "transit_connection_transfer_verbal": {
+      "phrases": {
+        "0": "Transfer at the station.",
+        "1": "Transfer at the <TRANSIT_STOP>.",
+        "2": "Transfer at the <TRANSIT_STOP> <STATION_LABEL>."
+      },
+      "station_label": "Station",
+      "example_phrases": {
+        "0": [
+          "Transfer at the station."
+        ],
+        "1": [
+          "Transfer at the Embarcadero Station."
+        ],
+        "2": [
+          "Transfer at the 8 St - NYU Station."
+        ]
+      }
+    },
+    "transit_remain_on": {
+      "phrases": {
+        "0": "Remain on the <TRANSIT_NAME>. (<TRANSIT_STOP_COUNT> <TRANSIT_STOP_COUNT_LABEL>)",
+        "1": "Remain on the <TRANSIT_NAME> toward <TRANSIT_HEADSIGN>. (<TRANSIT_STOP_COUNT> <TRANSIT_STOP_COUNT_LABEL>)"
+      },
+      "empty_transit_name_labels": [
+        "tram",
+        "metro",
+        "train",
+        "bus",
+        "ferry",
+        "cable car",
+        "gondola",
+        "funicular"
+      ],
+      "transit_stop_count_labels": {
+        "one": "stop",
+        "other": "stops"
+      },
+      "example_phrases": {
+        "0": [
+          "Remain on the New Haven. (1 stop)",
+          "Remain on the train. (3 stops)"
+        ],
+        "1": [
+          "Remain on the F toward JAMAICA - 179 ST. (10 stops)"
+        ]
+      }
+    },
+    "transit_remain_on_verbal": {
+      "phrases": {
+        "0": "Remain on the <TRANSIT_NAME>.",
+        "1": "Remain on the <TRANSIT_NAME> toward <TRANSIT_HEADSIGN>."
+      },
+      "empty_transit_name_labels": [
+        "tram",
+        "metro",
+        "train",
+        "bus",
+        "ferry",
+        "cable car",
+        "gondola",
+        "funicular"
+      ],
+      "example_phrases": {
+        "0": [
+          "Remain on the New Haven."
+        ],
+        "1": [
+          "Remain on the F toward JAMAICA - 179 ST."
+        ]
+      }
+    },
+    "transit_transfer": {
+      "phrases": {
+        "0": "Transfer to take the <TRANSIT_NAME>. (<TRANSIT_STOP_COUNT> <TRANSIT_STOP_COUNT_LABEL>)",
+        "1": "Transfer to take the <TRANSIT_NAME> toward <TRANSIT_HEADSIGN>. (<TRANSIT_STOP_COUNT> <TRANSIT_STOP_COUNT_LABEL>)"
+      },
+      "empty_transit_name_labels": [
+        "tram",
+        "metro",
+        "train",
+        "bus",
+        "ferry",
+        "cable car",
+        "gondola",
+        "funicular"
+      ],
+      "transit_stop_count_labels": {
+        "one": "stop",
+        "other": "stops"
+      },
+      "example_phrases": {
+        "0": [
+          "Transfer to take the New Haven. (1 stop)",
+          "Transfer to take the tram. (4 stops)"
+        ],
+        "1": [
+          "Transfer to take the F toward JAMAICA - 179 ST. (10 stops)"
+        ]
+      }
+    },
+    "transit_transfer_verbal": {
+      "phrases": {
+        "0": "Transfer to take the <TRANSIT_NAME>.",
+        "1": "Transfer to take the <TRANSIT_NAME> toward <TRANSIT_HEADSIGN>."
+      },
+      "empty_transit_name_labels": [
+        "tram",
+        "metro",
+        "train",
+        "bus",
+        "ferry",
+        "cable car",
+        "gondola",
+        "funicular"
+      ],
+      "example_phrases": {
+        "0": [
+          "Transfer to take the New Haven."
+        ],
+        "1": [
+          "Transfer to take the F toward JAMAICA - 179 ST."
+        ]
+      }
+    },
+    "transit_verbal": {
+      "phrases": {
+        "0": "Take the <TRANSIT_NAME>.",
+        "1": "Take the <TRANSIT_NAME> toward <TRANSIT_HEADSIGN>."
+      },
+      "empty_transit_name_labels": [
+        "tram",
+        "metro",
+        "train",
+        "bus",
+        "ferry",
+        "cable car",
+        "gondola",
+        "funicular"
+      ],
+      "example_phrases": {
+        "0": [
+          "Take the New Haven."
+        ],
+        "1": [
+          "Take the F toward JAMAICA - 179 ST."
+        ]
+      }
+    },
+    "turn": {
+      "phrases": {
+        "0": "به سمت <RELATIVE_DIRECTION> بپیچید.",
+        "1": "به سمت <RELATIVE_DIRECTION> بپیچید و وارد <STREET_NAMES> شوید.",
+        "2": "به سمت <RELATIVE_DIRECTION> بپیچید و وارد <BEGIN_STREET_NAMES> شوید. سپس در <STREET_NAMES> ادامه دهید.",
+        "3": "به سمت <RELATIVE_DIRECTION> بپیچید تا در <STREET_NAMES> بمانید.",
+        "4": "در <JUNCTION_NAME> به سمت <RELATIVE_DIRECTION> بپیچید.",
+        "5": "به سمت <RELATIVE_DIRECTION> بپیچید و به‌سمت <TOWARD_SIGN> بروید."
+      },
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk",
+        "the stairs",
+        "the bridge",
+        "the tunnel"
+      ],
+      "relative_directions": [
+        "چپ",
+        "راست"
+      ],
+      "example_phrases": {
+        "0": [
+          "Turn left."
+        ],
+        "1": [
+          "Turn right onto Flatbush Avenue."
+        ],
+        "2": [
+          "Turn left onto North Bond Street/US 1 Business/MD 924. Continue on MD 924."
+        ],
+        "3": [
+          "Turn right to stay on Sunstone Drive."
+        ],
+        "4": [
+          "Turn right at Mannenbashi East."
+        ],
+        "5": [
+          "Turn left toward Baltimore."
+        ]
+      }
+    },
+    "turn_verbal": {
+      "phrases": {
+        "0": "به سمت <RELATIVE_DIRECTION> بپیچید.",
+        "1": "به سمت <RELATIVE_DIRECTION> بپیچید و وارد <STREET_NAMES> شوید.",
+        "2": "به سمت <RELATIVE_DIRECTION> بپیچید و وارد <BEGIN_STREET_NAMES> شوید.",
+        "3": "به سمت <RELATIVE_DIRECTION> بپیچید تا در <STREET_NAMES> بمانید.",
+        "4": "در <JUNCTION_NAME> به سمت <RELATIVE_DIRECTION> بپیچید.",
+        "5": "به سمت <RELATIVE_DIRECTION> بپیچید و به‌سمت <TOWARD_SIGN> بروید."
+      },
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk",
+        "the stairs",
+        "the bridge",
+        "the tunnel"
+      ],
+      "relative_directions": [
+        "چپ",
+        "راست"
+      ],
+      "example_phrases": {
+        "0": [
+          "Turn left."
+        ],
+        "1": [
+          "Turn right onto Flatbush Avenue."
+        ],
+        "2": [
+          "Turn left onto North Bond Street, U.S. 1 Business."
+        ],
+        "3": [
+          "Turn right to stay on Sunstone Drive."
+        ],
+        "4": [
+          "Turn right at Mannenbashi East."
+        ],
+        "5": [
+          "Turn left toward Baltimore."
+        ]
+      }
+    },
+    "uturn": {
+      "phrases": {
+        "0": "دور بزنید و به سمت <RELATIVE_DIRECTION> برگردید.",
+        "1": "دور بزنید و به سمت <RELATIVE_DIRECTION> وارد <STREET_NAMES> شوید.",
+        "2": "دور بزنید و به سمت <RELATIVE_DIRECTION> ادامه دهید تا در <STREET_NAMES> بمانید.",
+        "3": "در <CROSS_STREET_NAMES> دور بزنید و به سمت <RELATIVE_DIRECTION> برگردید.",
+        "4": "در <CROSS_STREET_NAMES> دور بزنید و به سمت <RELATIVE_DIRECTION> وارد <STREET_NAMES> شوید.",
+        "5": "در <CROSS_STREET_NAMES> دور بزنید و به سمت <RELATIVE_DIRECTION> ادامه دهید تا در <STREET_NAMES> بمانید.",
+        "6": "در <JUNCTION_NAME> دور بزنید و به سمت <RELATIVE_DIRECTION> برگردید.",
+        "7": "دور بزنید و به سمت <RELATIVE_DIRECTION> به‌سمت <TOWARD_SIGN> بروید."
+      },
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk",
+        "the stairs",
+        "the bridge",
+        "the tunnel"
+      ],
+      "relative_directions": [
+        "چپ",
+        "راست"
+      ],
+      "example_phrases": {
+        "0": [
+          "Make a left U-turn."
+        ],
+        "1": [
+          "Make a right U-turn onto Bunker Hill Road."
+        ],
+        "2": [
+          "Make a left U-turn to stay on Bunker Hill Road."
+        ],
+        "3": [
+          "Make a left U-turn at Devonshire Road."
+        ],
+        "4": [
+          "Make a left U-turn at Devonshire Road onto Jonestown Road/US 22."
+        ],
+        "5": [
+          "Make a left U-turn at Devonshire Road to stay on Jonestown Road/US 22."
+        ],
+        "6": [
+          "Make a right U-turn at Mannenbashi East."
+        ],
+        "7": [
+          "Make a left U-turn toward Baltimore."
+        ]
+      }
+    },
+    "uturn_verbal": {
+      "phrases": {
+        "0": "دور بزنید و به سمت <RELATIVE_DIRECTION> برگردید.",
+        "1": "دور بزنید و به سمت <RELATIVE_DIRECTION> وارد <STREET_NAMES> شوید.",
+        "2": "دور بزنید و به سمت <RELATIVE_DIRECTION> ادامه دهید تا در <STREET_NAMES> بمانید.",
+        "3": "در <CROSS_STREET_NAMES> دور بزنید و به سمت <RELATIVE_DIRECTION> برگردید.",
+        "4": "در <CROSS_STREET_NAMES> دور بزنید و به سمت <RELATIVE_DIRECTION> وارد <STREET_NAMES> شوید.",
+        "5": "در <CROSS_STREET_NAMES> دور بزنید و به سمت <RELATIVE_DIRECTION> ادامه دهید تا در <STREET_NAMES> بمانید.",
+        "6": "در <JUNCTION_NAME> دور بزنید و به سمت <RELATIVE_DIRECTION> برگردید.",
+        "7": "دور بزنید و به سمت <RELATIVE_DIRECTION> به‌سمت <TOWARD_SIGN> بروید."
+      },
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk",
+        "the stairs",
+        "the bridge",
+        "the tunnel"
+      ],
+      "relative_directions": [
+        "چپ",
+        "راست"
+      ],
+      "example_phrases": {
+        "0": [
+          "Make a left U-turn."
+        ],
+        "1": [
+          "Make a right U-turn onto Bunker Hill Road."
+        ],
+        "2": [
+          "Make a left U-turn to stay on Bunker Hill Road."
+        ],
+        "3": [
+          "Make a left U-turn at Devonshire Road."
+        ],
+        "4": [
+          "Make a left U-turn at Devonshire Road onto Jonestown Road, U.S. 22."
+        ],
+        "5": [
+          "Make a left U-turn at Devonshire Road to stay on Jonestown Road, U.S. 22."
+        ],
+        "6": [
+          "Make a right U-turn at Mannenbashi East."
+        ],
+        "7": [
+          "Make a left U-turn toward Baltimore."
+        ]
+      }
+    },
+    "verbal_multi_cue": {
+      "phrases": {
+        "0": "<CURRENT_VERBAL_CUE> سپس <NEXT_VERBAL_CUE>",
+        "1": "<CURRENT_VERBAL_CUE> سپس، در فاصله <LENGTH>، <NEXT_VERBAL_CUE>"
+      },
+      "metric_lengths": [
+        "<KILOMETERS> کیلومتر",
+        "۱ کیلومتر",
+        "<METERS> متر",
+        "کمتر از ۱۰ متر"
+      ],
+      "us_customary_lengths": [
+        "<MILES> miles",
+        "1 mile",
+        "a half mile",
+        "a quarter mile",
+        "<FEET> feet",
+        "less than 10 feet"
+      ],
+      "example_phrases": {
+        "0": [
+          "Bear right onto East Fayette Street. Then Turn right onto North Gay Street."
+        ],
+        "1": [
+          "Bear right onto East Fayette Street. Then, in 500 feet, Turn right onto North Gay Street."
+        ]
+      }
+    },
+    "approach_verbal_alert": {
+      "phrases": {
+        "0": "در فاصله <LENGTH>، <CURRENT_VERBAL_CUE>"
+      },
+      "metric_lengths": [
+        "<KILOMETERS> کیلومتر",
+        "۱ کیلومتر",
+        "<METERS> متر",
+        "کمتر از ۱۰ متر"
+      ],
+      "us_customary_lengths": [
+        "<MILES> miles",
+        "1 mile",
+        "a half mile",
+        "a quarter mile",
+        "<FEET> feet",
+        "less than 10 feet"
+      ],
+      "example_phrases": {
+        "0": [
+          "In a quarter mile, Turn right onto North Gay Street."
+        ]
+      }
+    },
+    "pass": {
+      "phrases": {
+        "0": "از کنار <OBJECT_LABEL> عبور کنید.",
+        "1": "از چراغ راهنمایی در <OBJECT_LABEL> عبور کنید."
+      },
+      "object_labels": [
+        "the gate",
+        "the bollards",
+        "ways intersection"
+      ],
+      "example_phrases": {
+        "0": [
+          "Pass the gate."
+        ]
+      }
+    },
+    "elevator": {
+      "phrases": {
+        "0": "Take the elevator.",
+        "1": "Take the elevator to <LEVEL>."
+      },
+      "example_phrases": {
+        "0": [
+          "Take the elevator."
+        ],
+        "1": [
+          "Take the elevator to Level 1."
+        ]
+      }
+    },
+    "steps": {
+      "phrases": {
+        "0": "Take the stairs.",
+        "1": "Take the stairs to <LEVEL>."
+      },
+      "example_phrases": {
+        "0": [
+          "Take the stairs."
+        ],
+        "1": [
+          "Take the stairs to Level 2."
+        ]
+      }
+    },
+    "escalator": {
+      "phrases": {
+        "0": "Take the escalator.",
+        "1": "Take the escalator to <LEVEL>."
+      },
+      "example_phrases": {
+        "0": [
+          "Take the escalator."
+        ],
+        "1": [
+          "Take the escalator to Level 3."
+        ]
+      }
+    },
+    "level_change": {
+      "phrases": {
+        "0": "Continue to <LEVEL>."
+      },
+      "example_phrases": {
+        "0": [
+          "Continue to Level 2."
+        ]
+      }
+    },
+    "enter_building": {
+      "phrases": {
+        "0": "Enter the building.",
+        "1": "Enter the building, and continue on <STREET_NAMES>."
+      },
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk"
+      ],
+      "example_phrases": {
+        "0": [
+          "Enter the building."
+        ],
+        "1": [
+          "Enter the building, and continue on the walkway."
+        ]
+      }
+    },
+    "exit_building": {
+      "phrases": {
+        "0": "Exit the building.",
+        "1": "Exit the building, and continue on <STREET_NAMES>."
+      },
+      "empty_street_name_labels": [
+        "the walkway",
+        "the cycleway",
+        "the mountain bike trail",
+        "the crosswalk"
+      ],
+      "example_phrases": {
+        "0": [
+          "Exit the building."
+        ],
+        "1": [
+          "Exit the building, and continue on the walkway."
+        ]
+      }
+    }
+  }
+}
